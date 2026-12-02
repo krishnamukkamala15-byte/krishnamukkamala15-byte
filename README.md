@@ -47,13 +47,13 @@ I'm a second-year **B.Tech CSE** student at **SRM Institute of Science and Techn
 <img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/sec-intel.svg" alt="Intel" width="100%"/>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=krishnamukkamala15-byte&show_icons=true&hide_border=false&count_private=true&bg_color=070A08&title_color=2ECC71&text_color=9AA5A0&icon_color=C9A227&border_color=1C3A2C" alt="GitHub Stats" height="170"/>
+  <img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/profile/stats.svg" alt="GitHub Stats" height="170"/>
   <img src="https://leetcard.jacoblin.cool/krishna_mukkamala?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" height="170"/>
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=krishnamukkamala15-byte&background=070A08&border=1C3A2C&stroke=1C3A2C&ring=00A86B&fire=C9A227&currStreakNum=2ECC71&sideNums=9AA5A0&currStreakLabel=2ECC71&sideLabels=9AA5A0&dates=9AA5A0" alt="GitHub streak" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnamukkamala15-byte&layout=compact&hide_border=false&count_private=true&langs_count=8&bg_color=070A08&title_color=2ECC71&text_color=9AA5A0&border_color=1C3A2C" alt="Top Languages" height="170"/>
+  <img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/profile/top-langs.svg" alt="Top Languages" height="170"/>
 </p>
 
 <p align="center">
