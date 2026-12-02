@@ -1,130 +1,62 @@
-```{=html}
-<!--
-  KRISHNA MUKKAMALA — GITHUB PROFILE README
-  VERSION 01: AVENGERS / DOOMSDAY
--->
-```
-::: {align="center"}
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,45:3B0A0A,100:8B0000&height=210&section=header&text=KRISHNA%20MUKKAMALA&fontSize=38&fontColor=F5F5F5&fontAlignY=38&desc=BUILDING%20THE%20NEXT%20GENERATION%20OF%20TECH&descAlignY=59&descSize=13" width="100%" />`{=html}
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/header.svg" alt="Krishna Mukkamala, B.Tech CSE at SRM KTR, building toward AI and cybersecurity" width="100%"/>
 
-### `INITIATIVE: DOOMSDAY` · `STATUS: BUILDING`
-
-`<a href="https://git.io/typing-svg">`{=html}
-`<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2800&pause=900&color=E85D5D&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Python+%7C+C+%7C+Problem+Solving;Learning%2C+Building+%26+Experimenting;One+commit+at+a+time." alt="Typing SVG" />`{=html}
-`</a>`{=html}
-
-`<br/>`{=html}
-
-[![GitHub](https://img.shields.io/badge/GitHub-09090B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishnamukkamala15-byte)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/krishna-mukkamala-472082379/)
-[![Email](https://img.shields.io/badge/Contact-E11D48?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishnamukkamala15@gmail.com)
-:::
-
-------------------------------------------------------------------------
-
-## ⚡ THE INITIATIVE
-
-Hey! I'm **Krishna**, a Computer Science Engineering student at **SRM
-Institute of Science and Technology**.
-
-I'm interested in building useful technology, strengthening my
-programming fundamentals, and exploring how software can solve
-real-world problems. I enjoy collaborating with people, participating in
-tech events, and turning ideas into working projects.
-
--   🎓 CSE student at SRMIST
--   💻 Currently working with **Python** and **C**
--   🧠 Learning through projects, experimentation, and problem-solving
--   🤝 Interested in hackathons, collaboration, and developer
-    communities
--   🚀 Always looking for the next challenge to take on
-
-> *"The future is built one line of code at a time."*
-
-## 🛠️ THE TECH ARSENAL
-
-```{=html}
 <p align="center">
-```
-`<img src="https://skillicons.dev/icons?i=python,c,git,github,vscode&theme=dark" alt="Technology skills" />`{=html}
-```{=html}
+  <a href="https://www.linkedin.com/in/krishna-mukkamala-472082379/"><img src="https://img.shields.io/badge/LinkedIn-070A08?style=for-the-badge&logo=linkedin&logoColor=2ECC71"/></a>
+  <a href="mailto:krishnamukkamala15@gmail.com"><img src="https://img.shields.io/badge/Email-070A08?style=for-the-badge&logo=gmail&logoColor=2ECC71"/></a>
+  <a href="https://leetcode.com/u/krishna_mukkamala"><img src="https://img.shields.io/badge/LeetCode-070A08?style=for-the-badge&logo=leetcode&logoColor=C9A227"/></a>
+  <a href="https://github.com/krishnamukkamala15-byte"><img src="https://img.shields.io/badge/GitHub-070A08?style=for-the-badge&logo=github&logoColor=9AA5A0"/></a>
+  <!-- Resume button: delete the comment markers around the link below when your resume link is ready
+  <a href="YOUR_RESUME_LINK"><img src="https://img.shields.io/badge/Resume-070A08?style=for-the-badge&logo=readthedocs&logoColor=C9A227"/></a>
+  -->
 </p>
-```
-```{=html}
+
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/sec-dossier.svg" alt="The dossier" width="100%"/>
+
+I'm a second-year **B.Tech CSE** student at **SRM Institute of Science and Technology, Kattankulathur** (graduating 2029). I solve problems in **C++**, build with **Python and the Claude API**, and care about making systems that are hard to break. My long-term goal is to work where **AI and cybersecurity** meet.
+
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/ledger.svg" alt="Quick facts" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/sec-workshop.svg" alt="The workshop" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/proj-jarvis.svg" alt="J.A.R.V.I.S., a tiered agentic AI assistant, currently in design" width="100%"/>
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/proj-rescueflow.svg" alt="RescueFlow, emergency rescue coordination with a Queue and a Stack" width="49.5%"/>
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/proj-food.svg" alt="Food Wastage Tracker, built for Foundathon 3.0" width="49.5%"/>
+
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/sec-conquests.svg" alt="Conquests" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/impact.svg" alt="2 sponsorships secured, 15,000 rupees raised, 2 workshops coordinated, 8 people led, 200 plus attendees across 4 events" width="100%"/>
+
+- **GDG on Campus SRM**, Corporate & PR: sponsorships, fundraising and workshop coordination
+- **AWS Student Builder Group**, Corporate & PR Lead: sponsorship outreach and meeting documentation
+- **Aaruush**, SRM's national-level tech fest, Volunteer in the Fundaz domain: led a team of 8 running 4 events for 200+ attendees
+
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/sec-arsenal.svg" alt="The arsenal" width="100%"/>
+
 <p align="center">
-```
-`<img src="https://img.shields.io/badge/Python-Learning%20%26%20Building-3776AB?style=flat-square&logo=python&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/C-Programming-00599C?style=flat-square&logo=c&logoColor=white" />`{=html}
-`<img src="https://img.shields.io/badge/Git-Version%20Control-F05032?style=flat-square&logo=git&logoColor=white" />`{=html}
-```{=html}
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,cs,mysql,html,css,react,tensorflow,pytorch,aws,linux,git,github&perline=7&theme=dark" alt="Tech stack" />
 </p>
-```
-## 🧪 PROJECTS & EXPERIMENTS
 
-A few things I'm building, exploring, or planning:
+<p align="center">
+<img src="https://img.shields.io/badge/Keras-070A08?style=for-the-badge&logo=keras&logoColor=2ECC71"/>
+<img src="https://img.shields.io/badge/LangChain-070A08?style=for-the-badge&logo=langchain&logoColor=2ECC71"/>
+<img src="https://img.shields.io/badge/Hugging%20Face-070A08?style=for-the-badge&logo=huggingface&logoColor=C9A227"/>
+<img src="https://img.shields.io/badge/LeetCode-070A08?style=for-the-badge&logo=leetcode&logoColor=C9A227"/>
+</p>
 
-  -----------------------------------------------------------------------
-  Project                 Mission                 Status
-  ----------------------- ----------------------- -----------------------
-  **Hostel Food Waste     Explore ways to         💡 Idea / exploration
-  Analyzer**              understand and reduce   
-                          food waste in hostel    
-                          dining                  
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/sec-intel.svg" alt="Intel" width="100%"/>
 
-  **More projects         New experiments and     🔄 In progress
-  coming**                builds will appear here 
-  -----------------------------------------------------------------------
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=krishnamukkamala15-byte&show_icons=true&hide_border=false&count_private=true&bg_color=070A08&title_color=2ECC71&text_color=9AA5A0&icon_color=C9A227&border_color=1C3A2C" alt="GitHub Stats" height="170"/>
+  <img src="https://leetcard.jacoblin.cool/krishna_mukkamala?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode stats" height="170"/>
+</p>
 
-> Replace these entries with links to your actual repositories as you
-> publish projects. A small, finished project is better than an
-> impressive-sounding project that isn't built yet.
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=krishnamukkamala15-byte&background=070A08&border=1C3A2C&stroke=1C3A2C&ring=00A86B&fire=C9A227&currStreakNum=2ECC71&sideNums=9AA5A0&currStreakLabel=2ECC71&sideLabels=9AA5A0&dates=9AA5A0" alt="GitHub streak" height="170"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnamukkamala15-byte&layout=compact&hide_border=false&count_private=true&langs_count=8&bg_color=070A08&title_color=2ECC71&text_color=9AA5A0&border_color=1C3A2C" alt="Top Languages" height="170"/>
+</p>
 
-## 📊 GITHUB INTELLIGENCE
+<p align="center">
+  <img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
+</p>
 
-::: {align="center"}
-`<img height="165" src="https://github-readme-stats.vercel.app/api?username=krishnamukkamala15-byte&show_icons=true&theme=transparent&hide_border=true&title_color=E85D5D&icon_color=E85D5D&text_color=C9D1D9&ring_color=E85D5D" alt="GitHub stats" />`{=html}
-`<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishnamukkamala15-byte&layout=compact&theme=transparent&hide_border=true&title_color=E85D5D&text_color=C9D1D9" alt="Top languages" />`{=html}
-
-`<br/>`{=html}
-
-`<img src="https://streak-stats.demolab.com?user=krishnamukkamala15-byte&theme=transparent&hide_border=true&ring=E85D5D&fire=E85D5D&currStreakLabel=E85D5D&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak" />`{=html}
-:::
-
-## 🏆 MISSIONS & MILESTONES
-
--   🎪 Participated in student tech-event activities and collaborative
-    event work.
--   🌱 Building a stronger foundation in programming and software
-    development.
--   🎯 Working towards creating projects that demonstrate practical
-    problem-solving.
-
-## 🔭 CURRENT STATUS
-
-``` text
-CLASSIFIED // DEVELOPER PROFILE
-
-Primary focus    : Computer Science & Engineering
-Languages        : Python, C
-Current mission  : Learn • Build • Collaborate
-Next objective   : Ship more practical projects
-Operating mode   : Always learning
-```
-
-## 🤝 JOIN THE TEAM
-
-I'm open to connecting with fellow developers, collaborating on
-projects, and learning from the community.
-
-::: {align="center"}
-[![GitHub](https://img.shields.io/badge/Explore%20my%20repositories-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/krishnamukkamala15-byte)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishna-mukkamala-472082379/)
-[![Email](https://img.shields.io/badge/Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:krishnamukkamala15@gmail.com)
-
-`<br/>`{=html}
-
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,55:3B0A0A,100:09090B&height=110&section=footer" width="100%" />`{=html}
-
-`<sub>`{=html}"Whatever it takes." · Keep learning. Keep building. Keep
-shipping.`</sub>`{=html}
-:::
+<img src="https://raw.githubusercontent.com/krishnamukkamala15-byte/krishnamukkamala15-byte/main/assets/footer.svg" alt="Building, breaking, securing." width="100%"/>
